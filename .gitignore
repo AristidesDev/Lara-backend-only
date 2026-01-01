@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+extracted/
+MIGRATION_REPORT.md
+create_admin.py
+check_admin.py

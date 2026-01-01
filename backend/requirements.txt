@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+aiosqlite
+pydantic[email]
+python-multipart
+pillow
+celery[redis]
+redis
+python-jose[cryptography]
+passlib[bcrypt]
+fastapi-pagination
+requests
+meilisearch
+python-dotenv
