@@ -1,7 +1,67 @@
+# Python
 venv/
 __pycache__/
 *.pyc
-extracted/
-MIGRATION_REPORT.md
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PYTHONPATH
+
+
+
+# Database
+*.db
+
+# Development
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Temporary files
+*.log
+*.tmp
+
+# Admin scripts (for security)
+*.md
 create_admin.py
 check_admin.py
+migrate_data.py
+populate_test_data.py
+test_api_complete.py
+*.sqbpro
+api_test_report.json
+setup_test_environment.sh
+
+# data extracted
+extracted/
